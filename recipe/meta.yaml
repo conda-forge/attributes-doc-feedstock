@@ -1,13 +1,13 @@
 {% set name = "attributes-doc" %}
-{% set version = "0.4.0" %}
+{% set version = "0.5.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/attributes-doc-{{ version }}.tar.gz
-  sha256: b1576c94a714e9fc2c65c47cf10d0c8e1a5f7c4f5ae7f69006be108d95cbfbfb
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 2b29ceb27ccaa85748df19b1c955c7675afca66bc3b1442181d0019b0a79a33a
 
 build:
   noarch: python
